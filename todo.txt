@@ -1,0 +1,163 @@
+1.INTEGRATED SITUATION
+Scenario
+Volcano Co Ltd is a fully licensed and government-registered transport and
+vehicle hire company that has been operating in Rwanda since 2012.
+Headquartered in Kigali, the company maintains a diverse and growing fleet
+of over 60 vehicles, including economy sedans, executive SUVs, passenger
+minibuses, and heavy-duty cargo trucks. Volcano Co Ltd provides vehicle
+hire and transport services to a wide range of clients, including individual
+travellers, tour operators, international NGOs, government agencies,
+construction companies, and corporate organizations operating across all
+five provinces of Rwanda.
+Each vehicle in the Volcano Co Ltd fleet is assigned to a licensed driver based
+on vehicle type and driver qualifications. The company employs over 70
+professional drivers, each holding different classes of driving licenses.
+Drivers are responsible for transporting clients to their destinations safely,
+maintaining logbooks of trips completed, and reporting any vehicle defects
+
+encountered during service. The operations team at Volcano Co Ltd
+coordinates vehicle assignments, manages client bookings, tracks fuel
+consumption, and schedules periodic maintenance for every vehicle in the
+fleet.
+Despite its years of operation and a rapidly growing client base, Volcano Co
+Ltd continues to manage all its fleet operations - including vehicle records,
+driver assignments, client bookings, maintenance schedules, and financial
+billing - using a combination of paper-based logbooks, handwritten
+booking registers, and basic Microsoft Excel spreadsheets maintained on
+individual computers by different members of staff. This fragmented and
+manual approach has given rise to serious and costly operational problems
+that have begun to threaten the company's reputation and profitability.
+Among the most critical problems encountered are the following: First,
+vehicles are frequently double-booked because there is no centralized
+booking system, and different operations staff accept bookings for the same
+vehicle from different clients without realizing the conflict. This has resulted
+in repeated incidents of client disappointment and reputational damage.
+Second, vehicle maintenance is often delayed or entirely missed because
+maintenance schedules are tracked on paper and are not linked to vehicle
+usage data. Several vehicles have broken down during
+
+client trips due to missed servicing, resulting in expensive emergency
+repairs and client compensation claims. Third, driver assignment records
+are inconsistent - it is not always clear which driver is assigned to which
+vehicle, and cases of unauthorized vehicle use have been reported. Fourth,
+billing and fare calculation are done manually by the accounts team using
+handwritten rates, leading to billing errors, disputes with clients, and
+revenue losses. Fifth, generating monthly fleet performance reports - such
+as total bookings per vehicle, revenue per client, driver trip records, and
+maintenance cost summaries - requires the operations manager to spend
+several days collecting data from different logbooks and spreadsheets,
+resulting in reports that are often incomplete, inaccurate, and submitted too
+late to be useful for management decision-making.
+
+The Board of Directors of Volcano Co Ltd, concerned by the growing
+operational inefficiencies and the financial losses they are causing, has
+approved a strategic initiative to fully computerize the company's fleet
+management operations. The proposed system - to be named the Volcano
+
+Co Ltd Fleet Management System (VCFMS) - must provide a centralized,
+web-based platform that enables operations staff to register all vehicles and
+their specifications, enroll and manage driver profiles with license details,
+maintain a digital client database, process and manage vehicle bookings
+with automatic fare calculation, record all vehicle maintenance activities
+and associated costs, and automatically generate accurate monthly fleet
+performance and booking reports. The system must also include a secure
+login mechanism with username and password authentication to ensure
+that access is restricted to authorized Volcano Co Ltd staff only.
+
+Task: Computerize Volcano Co Ltd Fleet Management Operations
+As a full stack developer, you are given 7 hours to develop this web-based application
+by:
+1. Using the attributes provided below, design an Entity Relationship
+
+agement S
+
+Diagram (ERD) that represents the relationship between the entities.
+
+pntend proj
+
+#Identify appropriate primary keys and foreign keys based on the relationships
+among entities.
+Entities and attributes are:
+1. Vehicle (vehicleID, plateNumber, make, model, yearOfManufacture,
+vehicleType, seatingCapacity, status)
+2. Driver (driverID, firstName, lastName, licenseNumber, licenseClass, telephone,
+district, vehicleID)
+
+, Client, Bo
+
+3. Client (clientID, clientName, clientType, telephone, email, district)
+
+oking form
+
+4. Booking (bookingID, bookingDate, startDate, endDate,
+destination, totalFare, paymentStatus, clientID, vehicleID,
+
+assword.
+
+driverID)
+
+
+5. Maintenance (maintenanceID, maintenanceDate, maintenanceType, cost,
+garage, description, vehicleID)
+
+
+# ERD should be drawn before using the computer.
+
+
+ERD should be drawn on plain paper using pencils.
+#ERD should indicate cardinalities and relationships with correct symbols.
+
+
+
+2 Creating a database called VCFMS with Vehicle, Driver, Client, Booking,
+and Maintenance tables as designed in the ERD.
+Use this information for vehicle types and fare calculation:
+
+Vehicle Type           Base Fare(RWF/day)          Extra Km Charge(RWF/km)             Insurance Fee(RWF)
+
+Sedan                  25,000                      50                                  2,000
+
+Minibus                60,000                      80                                  5,000
+
+Cargo Truck            80,000                      1,200                               8,000
+
+SUV                    45,000                      70                                  3,500
+
+3. Saving your work in your real names in a folder called
+(FirstName_LastName_National_Practical_Exam_2025).
+4. Preparing React.js Front-end application development environment
+by installing required modules and dependencies.
+5. Preparing JavaScript runtime environment for Node.js.
+6. Creating React.js components with UI features that will enable users to input data
+and display required reports.
+
+# Menu bar/Pages of the web application should include: Vehicles,
+
+
+Drivers, Clients, Bookings, Maintenance, Reports, and Logout
+options.
+# The web application should be responsive.
+7. Developing backend and frontend of the Volcano Co Ltd Fleet Management System.
+Name the backend project folder as backend-project and the frontend project
+folder as frontend-project.
+I Use Tailwind CSS to implement UI design.
+Your backend application should communicate with
+MySQL/MongoDB to perform CRUD operations using Node.js
+runtime environment and Express.js framework.
+Note: 1. Insert operation should be used on all 5 forms (Vehicle, Driver, Client, Booking,
+Maintenance)
+2. Delete, Update, and Retrieve operations should only be used on Booking form
+8. Creating a session-based login user account with username and password.
+9. Integrating your React.js application to the backend using Axios to input data and
+display required reports.
+10. Generating a Monthly Fleet Booking Report composed of: ClientName,
+VehiclePlate, DriverName, Destination, StartDate, EndDate, TotalFare,
+PaymentStatus.
+11. Removing permanently your project with its related configurations after being
+marked.
+Ask permission from the assessor before removing your project.,
+
+I need fewer codes but full project must work well(USE MYSQL also no MONGODB), in backend-project use components, db folder, controller folder, route folder, an server.js for frontend use React as suggested but don't use old react use npm create vite@latest -- --template react .
+(vite based) and also don't use gradients when designing, in backend include also DB.sql file so I would paste it but its good if in backend be contained so when db not there be created automatically and when those tables not there when runnign server be created automatically, every Instruction must be followed well
+
+make project first u will install npm packages after everythng done
